@@ -1,1 +1,1 @@
-Welcome to the SandScript wiki!
+Welcome to the SandScript wiki! :D
