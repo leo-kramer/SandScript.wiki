@@ -1,3 +1,5 @@
+# Ideas & Concept
+
 Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn concept te komen:
 
 <img src="img/Brainstorm.jpg" width="300px" alt="Een brainstorm naar een concept toe">
