@@ -1,4 +1,5 @@
-# Job Stories
+# Job Stories 💼
+
 Bij de job stories besloot ik te focussen op de functie waarbij je brieven, foto’s, en andere voorwerpen in een fles kan doen. Uiteindelijk gaat deze fles de oceaan in gegooid worden, dus dat gedeelte van het concept heb ik in gedachten gehouden voor de job stories. 
 
 1.	Wanneer ik een fles in de oceaan wil gooien, wil ik het kunnen vullen met een brief, zodat ik een bericht kan versturen naar een onbekend persoon.

@@ -1,4 +1,4 @@
-# Design
+# Design 🎨
 
 Omdat de thema gaat over een brief in een fles (en deze flessen op een strand gevonden worden) was dat een grote inspiratie om strand als thema aan te houden voor de webapp.
 
@@ -6,7 +6,7 @@ Qua kleuren zocht ik vooral voor avontuurlijke kleuren en die ook een beetje don
 
 <img src="img/Design.png" width="700px" alt="Een style tile van de design van het concept">
 
-## Interface
+## Minimum Viable Product
 
 De wireframes besloot ik met lo-fi aan te geven aangezien [design](#design) de stijl van het product vrij duidelijk aangeeft.
 

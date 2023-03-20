@@ -1,4 +1,7 @@
-# Ideas & Concept
+# Ideas & Concept 🪄
+
+## Why SandScript?
+.
 
 Bij de les van Project Tech heb ik de volgende brainstorm gedaan om op mijn concept te komen:
 
