@@ -9,5 +9,5 @@
 ## Configuration
 
 - [👥 Task Division](https://github.com/Leo-Wolff/SandScript/wiki/task)
-- [🕥 Version Control](https://github.com/Leo-Wolff/SandScript/wiki/version)
+- [🕥 Git Strategy](https://github.com/Leo-Wolff/SandScript/wiki/git)
 - [📝 Code Standards](https://github.com/Leo-Wolff/SandScript/wiki/standards)

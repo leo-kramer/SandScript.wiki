@@ -1,1 +1,3 @@
 # Code Standards 📝
+
+## Formatter & Linter
