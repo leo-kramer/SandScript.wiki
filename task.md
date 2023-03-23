@@ -3,6 +3,7 @@
 | Teammates | Responsibility |
 | ------------- |:-------------:|
 | Leo | Repository leader, documentation and planner, draft feature |
-| Sven | Review code, log in and register feature |
-| Kevin | Review code, filter feature |
-| Enis | Design look-and-feel of app, match feature |
+| Sven | Review code, proof-reading wiki, register and cybersecurity feature |
+| Kevin | Review code, code app flow, filter feature |
+| Enis | Design of app, documentation, match feature |
+| Robin | Log in and update feature |

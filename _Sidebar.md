@@ -12,7 +12,7 @@
 - [🕥 Git Strategy](https://github.com/Leo-Wolff/SandScript/wiki/git)
 - [📝 Code Standards](https://github.com/Leo-Wolff/SandScript/wiki/standards)
 
-## Process 
+## Process
 
 - [⌛ Log](https://github.com/Leo-Wolff/SandScript/wiki/log)
 - [📚 Sources](https://github.com/Leo-Wolff/SandScript/wiki/sources)
