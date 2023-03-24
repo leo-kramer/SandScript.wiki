@@ -8,7 +8,11 @@ Week 6 was when our team was officially formed and mainly discussed how will we 
 .
 
 ### Kevin
-.
+- Made a CSS file with every color, font and spacing to use for this project
+- Made a mock-up of a standard EJS file for every page we need
+- Homepage has been made, just needs some slight tweaks according to the design
+- Got the filter function to work and deployed on the Discover page
+- Wrote a piece in the wiki about the requirements for our app
 
 ### Leo
 - Translated the entire wiki into english for consistency.
