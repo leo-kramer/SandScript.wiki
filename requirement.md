@@ -2,6 +2,15 @@
 
 | Requirements | MoSCoW |
 | ------------- |:-------------:|
+| The user must be able to register or login. | M |
+| The user must be able to edit his/her profile details. | M |
+| The user must be able to logout. | M |
+| The user must be able te see the remaining time when a treasure chest is spawning | M |
+| The user must be able to see what items are in their bag. | M |
+| The user must be able to see how much bottle he/she has. | M |
+| The user must be able to discover all possible matches | M |
+| The user must be able to reject or accept a possible matches. | M |
+| The user must be able to filter between the possible matches. | M |
 | The user must be able to write a letter. | M |
 | The user must be able to style the text of their letter. | C |
 | The user must have no character limit in their letter. | M |
