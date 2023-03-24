@@ -1,7 +1,7 @@
 # Job Stories 💼
 
-## Draft feature
-The following job stories are about the feature of putting letters, photo, and trinkets in a bottle (and also the entire drafts process). It was kept in mind that this bottle would then afterwards be either thrown into the ocean or campfire.
+## Our app
+The following job stories are about the feature of login in, registering, filtering, matching, putting letters, photo, and trinkets in a bottle (and also the entire drafts process). It was kept in mind that this bottle would then afterwards be either thrown into the ocean or campfire.
 
 1. When I want to throw a bottle into the ocean, I want to be able to fill it with a letter so that I can send a message to an unknown person.
 2. When I write a letter, I want to be able to decide for myself whether it is anonymous or not, so that I can be free in my expression in the letter.
