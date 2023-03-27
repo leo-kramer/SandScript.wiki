@@ -27,3 +27,7 @@ Week 6 was when our team was officially formed and mainly discussed how will we 
 ### Sven
 - Focused on making my individual feature so I can integrate that in the group project
 - Discussed with Robin what we will do during the the team project, since we have the same individual features. I will be focusing on the register feature and improving that
+
+### Robin 
+- Add login to project
+- Add mongoose (for now only user) 
