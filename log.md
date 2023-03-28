@@ -2,7 +2,7 @@
 
 ## Week 6
 ## TLDR
-Week 6 was when our team was officially formed and mainly discussed how will we work together within this project. We also integrated all of our features within our chosen concept.
+Week 6 was when our team was officially formed and mainly discussed how will we work together within this project. We also integrated most of our features within our chosen concept. Other than that we also took the time to redesign SandScript to give it a more professional and uniform look. This also got us to really think how the app as a whole works and the cohesion between our features.
 
 ### Enis
 - Made the whole design of the app
@@ -23,6 +23,8 @@ Week 6 was when our team was officially formed and mainly discussed how will we 
 - Translated the entire wiki into english for consistency.
 - Wrote the sections "Concept" and "Configuration".
 - Set up the Github repository + project to do list.
+- Drew island, bottle in the water, and treasure chest images.
+- Created the basic HTML and CSS for the text editor (with Quill all set up).
 
 ### Sven
 - Focused on making my individual feature so I can integrate that in the group project
