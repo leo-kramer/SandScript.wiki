@@ -18,6 +18,7 @@ Week 2:
 - Added comments to code
 - Added Kevin his part of sorting because his local environment has problems 
 - Fixed a lot of errors with Kevin whilst changing to MVC
+- fixed Kevins problem, due to cookies.
 
 ### Kevin
 Week 1:
@@ -35,6 +36,7 @@ Week 2:
 - Added styling to matches and on sorting function
 - Fixed a lot of errors with Enis whilst changing to MVC
 - On Friday I got a problem with my local environment. This problem is still not fixed. I seems i can't get the latest version
+- Eventually fixed it. the cookies where the problem
 
 ### Leo
 - Translated the entire wiki into english for consistency.
