@@ -50,5 +50,10 @@ Week 2:
 - Discussed with Robin what we will do during the the team project, since we have the same individual features. I will be focusing on the register feature and improving that
 
 ### Robin 
+Week 1:
 - Add login to project
-- Add mongoose (for now only user) 
+- Add Mongoose (for now only user) 
+Week 2:
+- Removed Mongoose ​​after merging because I am the only one who has tuned his application to it. 
+- My entire function changed to Mongodb.
+- Fixing merge problems between login and matching with Enis. 
