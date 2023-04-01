@@ -53,6 +53,7 @@ Week 2:
 Week 1:
 - Add login to project
 - Add Mongoose (for now only user) 
+
 Week 2:
 - Removed Mongoose ​​after merging because I am the only one who has tuned his application to it. 
 - My entire function changed to Mongodb.
