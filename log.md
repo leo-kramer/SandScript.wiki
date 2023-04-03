@@ -13,12 +13,13 @@ Week 1:
 - I worked on combining my matching function with the filtering function together with Kevin. It's now possible to change status to liked, we need to figure out how it works with the filter function. It works now for like 80%.
 
 Week 2:
-- Matched function made and tested
-- MVC model tackled with Kevin so that there will be more of a structured work environment 
-- Added comments to code
-- Added Kevin his part of sorting because his local environment has problems 
-- Fixed a lot of errors with Kevin whilst changing to MVC
+- Matched function made and tested.
+- MVC model tackled with Kevin so that there will be more of a structured work environment .
+- Added comments to code.
+- Added Kevin his part of sorting because his local environment has problems. 
+- Fixed a lot of errors with Kevin whilst changing to MVC.
 - fixed Kevin's problem, due to cookies.
+- Fixed merge problems between login and matching with Robin.
 
 ### Kevin
 Week 1:
