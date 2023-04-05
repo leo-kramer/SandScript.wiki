@@ -24,12 +24,10 @@
 > _camelCase_ is an NPM package that upholds camelCase standards instead of hyphen or any other alternatives.
 
 - cookie-parser
-<!-- SOMEONE ELSE EXPLAIN THIS PLEASE -->
-> .
+> Dit is een hulpmiddel dat wordt gebruikt om cookies te lezen en te decoderen die zijn opgeslagen in de HTTP-header van een inkomend verzoek. Het maakt deze informatie toegankelijk voor andere delen van de webapplicatie.
 
 - cookie-session
-<!-- SOMEONE ELSE EXPLAIN THIS PLEASE -->
-> .
+> Dit is een andere middleware die wordt gebruikt om sessies op te slaan in de vorm van cookies op de client-side. Hiermee kunnen webapplicaties informatie over gebruikerssessies opslaan en ophalen, zoals inloggegevens of voorkeuren, voor een meer gepersonaliseerde ervaring.
 
 - dotenv
 > _dotenv_ is a tool to save database log in information. This way you can hide that information when pushing it to GitHub to avoid your database from becoming compromised.
