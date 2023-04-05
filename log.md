@@ -111,5 +111,7 @@ This week on Wednesday is when the deadline was for our project. We used these 3
 
 ### Sven
 - Improved the styling of the register page so that it now matches the login page and the rest of the app
+- Added text to the chapters "mvc" and "Home" in the wiki
+- Added text to the README with group information
 
 ### Robin
