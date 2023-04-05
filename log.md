@@ -103,15 +103,17 @@ This week on Wednesday is when the deadline was for our project. We used these 3
 - made fixes to styling on almost every page
 - changed the homepage's design to what Enis has designed
 - Did multiple style changes so it looks better on the login, profile and account page
-- I looked at all the styling en changed evry px to em
+- I looked at all the styling en changed every px to em
 - I looked at the css and made sure we just the same code principals
 - I researched how gulp worked
 - Installed gulp to the project
-- Merged development-css into dvelopment
+- Removed NPM packeges that didn't have a purpose
+- Merged development-css into development
 - Merged development-refactoring with Leo into development
 - Fixed all bugs in development branch
 - Wrote the chapter Build Tools
 - Fixed gulp so it automatically changes if you change something in a specific .css file
+- Wrote what gulp & gulp concat is in NPM Packages wiki
 
 ### Leo
 - Connected matching feature with drafts feature (author and recipient field get properly added).
