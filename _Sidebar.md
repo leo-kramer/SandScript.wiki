@@ -27,4 +27,5 @@
 ## Process
 
 - [⌛ Log](https://github.com/Leo-Wolff/SandScript/wiki/log)
+- [🧭 Reflection](https://github.com/Leo-Wolff/SandScript/wiki/reflection)
 - [📚 Sources](https://github.com/Leo-Wolff/SandScript/wiki/sources)
