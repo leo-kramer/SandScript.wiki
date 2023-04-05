@@ -3,13 +3,109 @@
 <!-- Explain what every field in a user document does (especially focus on how it takes care of matches) -->
 
 ### Profile Information
-<!-- age, name, gender, interests, language, country, photo -->
+De Name, Age, Gender, Interests, Language, Country en Photo behoort tot de informatie van een profiel.
 
 ### Account information
 <!-- username, password, email -->
 
 ### Matching
-<!-- Liked, disliked, likedby, matches -->
+#### Liked and Disliked
+Liked en disliked laten zien wie er zijn geliked en gedisliked door de gebruiker. Zo weten wij ook welke andere gebruikers de huidige gebruiker heeft gehad. Aangezien er wordt gezocht naar users waarvan de username zich niet bevindt in Liked en Disliked. Zie code snippet.
+JavaScript
+```
+       const firstMatch = await users.findOne({
+           ...filters,
+           username: {
+               $nin: [...currentUser.liked, ...currentUser.disliked],
+               $not: { $eq: currentUser.username },
+           }
+       })
+```
+
+Als de gebruiker op like klikt wordt de username ook gepushed naar liked in de db hetzelfde geldt voor disliked maar wordt de username naar disliked gepushed. Zie code snippet, wij hebben expres gebruik gemaakt van de usernames om zo onze data in de database overzichtelijk te houden vandaar dat wij ook geen objectId’s hebben gebruikt om te pushen. 
+Javascript
+```
+       await users.updateOne(
+           { username: currentUser.username }, // Update firstMatched db
+           { $push: { liked: firstMatch.username } } // Add currentUser username to liked
+      )
+```
+
+#### LikedBy
+De likedBy in de database is bedoeld om te weten door welke gebruikers de huidige gebruiker is geliked. Op deze manier wordt er ook gekeken of de gebruikers een match zijn. Dit wordt gedaan door na op de like geklikt te hebben, te kijken of de likedBy dezelfde username bevat net als die is geliked. Komen deze overeen is het een match. Zie code snippet.
+Javascript
+```
+       if (
+           currentUser.liked.includes(firstMatch.username) &&
+           currentUser.likedBy.includes(firstMatch.username)
+       ) {
+           // If firstMatch username is in the currentUser Liked and likedBy redirect to matched
+           console.log("match")
+           await users.updateOne(
+               { username: currentUser.username }, // Update firstMatched db
+               { $push: { matches: firstMatch.username } } // Add currentUser username to matches
+           )
+
+
+           await users.updateOne(
+               { username: firstMatch.username }, // Update firstMatched db
+               { $push: { matches: currentUser.username } } // Add currentUser username to matches
+           )
+
+
+           currentUser.matches.push(firstMatch.username)
+
+
+           res.redirect("/match")
+       } else {
+           // Else no match redirect to discover page
+           console.log("geen match")
+           res.redirect("/discover")
+       }
+```
+
+#### Matches
+In de database hebben wij ook staan matches. In de matches worden alle matches getoond die de gebruikers hebben. De username’s van gebruikers komt terecht in de mastches doordat de code (zie code snippet) ervoor zorgt dat deze gepushed worden naar de juiste gebruiker. Dit gebeurd alleen als ze een match zijn.
+Javascript
+```
+           await users.updateOne(
+               { username: currentUser.username }, // Update firstMatched db
+               { $push: { matches: firstMatch.username } } // Add currentUser username to matches
+           )
+
+
+           await users.updateOne(
+               { username: firstMatch.username }, // Update firstMatched db
+               { $push: { matches: currentUser.username } } // Add currentUser username to matches
+           )
+```
+
+Dit doe ik ook zodat de matches van de gebruikers makkelijker ingeladen kunnen worden.
+Javascript
+```
+const userMatches = await users
+           .find({ username: { $in: currentUser.matches } })
+           .toArray()
+```
+HTML
+```
+<% userMatches.forEach((match)=> { %>
+     <section class="matchable m-page">
+       <article class="event-found">
+           <div class="Photo">
+             <img src="<%= match.photo %>" alt="Photo of user"/>
+           </div>
+           <div class="bio">
+             <h2><%= match.name %></h2>
+             <p>, <%= match.age %></p>
+             <p>, <%= match.gender %></p>
+             <p>, <%= match.country %></p>
+             <p class="username"><%= match.username %></p>
+           </div>
+       </article>
+   </section>
+   <% }) %>
+```
 
 ## Letters
 The letters collection handles the drafts of the concept. In hindsight it would’ve been more optimal to have included these fields within the users collection since in terms of coding that made the process a bit more difficult.
