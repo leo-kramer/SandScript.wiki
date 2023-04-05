@@ -87,8 +87,18 @@ In week 7 we got the first iteration going of combining our features together so
 This week on Wednesday is when the deadline was for our project. We used these 3 days to once again merge all our features together so that we have our completed product (with some clean-up). We also finished up writing our wiki.
 
 ### Enis
+- Matched function added to show the person with who you matched.
+- Added matches function and showing matches list.
+- Merged Matchen with Filteren did it with Kevin.
+- After it worked we merged with development.
+- Helped Kevin a bit with css.
+- Updated the screenflow.
+- Text written in Wiki Design and added images to it.
+- Text written in Wiki NPM packages (cookie-parser and cookie-session).
 
 ### Kevin
+- Merged Matchen with Filteren did it with Enis.
+- After it worked we merged with development.
 
 ### Leo
 - Connected matching feature with drafts feature (author and recipient field get properly added).
