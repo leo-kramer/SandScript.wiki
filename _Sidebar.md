@@ -23,11 +23,6 @@
 
 - [💞 Client-side Cohesion](https://github.com/Leo-Wolff/SandScript/wiki/cohesion)
 - [🔨 Build Tools](https://github.com/Leo-Wolff/SandScript/wiki/buildtools)
-- [🏃 Performance](https://github.com/Leo-Wolff/SandScript/wiki/performance)
-
-<!-- ## Topics -->
-
-<!-- Add here your own heading for whichever topic you decided to do -->
 
 ## Process
 

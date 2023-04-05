@@ -1,7 +1,5 @@
 # MVC Model 🏠
 
-<!-- Show the map structure (you can just use screenshots) and explain how the MVC model got applied -->
-
 MVC stands for Model View Controller. It is a design pattern in software development that separates the overall code into different functionalities:
 
 - Model handles the structure of the data
@@ -9,8 +7,7 @@ MVC stands for Model View Controller. It is a design pattern in software develop
 - Controller handles the logic of the app and acts as a 'bridge' between the Model and View
 
 ## Implementation
-
-![Map structure of the project](./img/Map-structure.png 'Map structure of the project')
+<img src="img/Map-structure.png" width="200px">
 
 Above is a picture showing how we implemented the MVC model into our project.
 

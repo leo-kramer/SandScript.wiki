@@ -2,6 +2,15 @@
 ## Users
 <!-- Explain what every field in a user document does (especially focus on how it takes care of matches) -->
 
+### Profile Information
+<!-- age, name, gender, interests, language, country, photo -->
+
+### Account information
+<!-- username, password, email -->
+
+### Matching
+<!-- Liked, disliked, likedby, matches -->
+
 ## Letters
 The letters collection handles the drafts of the concept. In hindsight it would’ve been more optimal to have included these fields within the users collection since in terms of coding that made the process a bit more difficult.
 

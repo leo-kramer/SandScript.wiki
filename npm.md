@@ -30,10 +30,10 @@
 > _camelCase_ is an NPM package that upholds camelCase standards instead of hyphen or any other alternatives.
 
 - cookie-parser
-> Dit is een hulpmiddel dat wordt gebruikt om cookies te lezen en te decoderen die zijn opgeslagen in de HTTP-header van een inkomend verzoek. Het maakt deze informatie toegankelijk voor andere delen van de webapplicatie.
+> _cookie-parser_ is a tool used to read and decrypt cookies stored in the HTTP header of an incoming request. It makes this information accessible to other parts of the web application.
 
 - cookie-session
-> Dit is een andere middleware die wordt gebruikt om sessies op te slaan in de vorm van cookies op de client-side. Hiermee kunnen webapplicaties informatie over gebruikerssessies opslaan en ophalen, zoals inloggegevens of voorkeuren, voor een meer gepersonaliseerde ervaring.
+> _cookie-session_ is another middleware NPM used to store sessions in the form of cookies on the client side. It allows web applications to store and retrieve user session information, such as login credentials or preferences, for a more personalized experience.
 
 - dotenv
 > _dotenv_ is a tool to save database log in information. This way you can hide that information when pushing it to GitHub to avoid your database from becoming compromised.
