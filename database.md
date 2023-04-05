@@ -66,7 +66,6 @@ Javascript
 
 #### Matches
 In de database hebben wij ook staan matches. In de matches worden alle matches getoond die de gebruikers hebben. De username’s van gebruikers komt terecht in de mastches doordat de code (zie code snippet) ervoor zorgt dat deze gepushed worden naar de juiste gebruiker. Dit gebeurd alleen als ze een match zijn.
-
 Javascript
 ```
            await users.updateOne(
@@ -79,6 +78,33 @@ Javascript
                { username: firstMatch.username }, // Update firstMatched db
                { $push: { matches: currentUser.username } } // Add currentUser username to matches
            )
+```
+
+Dit doe ik ook zodat de matches van de gebruikers makkelijker ingeladen kunnen worden.
+Javascript
+```
+const userMatches = await users
+           .find({ username: { $in: currentUser.matches } })
+           .toArray()
+```
+HTML
+```
+<% userMatches.forEach((match)=> { %>
+     <section class="matchable m-page">
+       <article class="event-found">
+           <div class="Photo">
+             <img src="<%= match.photo %>" alt="Photo of user"/>
+           </div>
+           <div class="bio">
+             <h2><%= match.name %></h2>
+             <p>, <%= match.age %></p>
+             <p>, <%= match.gender %></p>
+             <p>, <%= match.country %></p>
+             <p class="username"><%= match.username %></p>
+           </div>
+       </article>
+   </section>
+   <% }) %>
 ```
 
 ## Letters
