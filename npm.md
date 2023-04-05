@@ -4,6 +4,12 @@
 - ESLint
 > _ESLint_ is a linter that checks whether your code is not only semantically correct, but also consistent in style.
 
+- Gulp
+> _Gulp_ is a task runner, which means it automates repetitive tasks in a web development workflow. It is commonly used for tasks such as compiling CSS from Sass, concatenating and minifying JavaScript files, optimizing images, and live-reloading web pages during development.
+
+- Gulp concat
+> _Gulp concat_ is a task in the Gulp build system that concatenates multiple files into a single file.
+
 - Nodemon
 > With _Nodemon_ your server will automatically start running as soon as you have updated something. Normally you would have to run `node server.js` every time you change the terminal to reload your page. Using the run script below, _Nodemon_ can automatically do `node server.js` in the terminal on every change.
 > ```
