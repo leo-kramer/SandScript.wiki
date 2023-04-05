@@ -11,8 +11,7 @@ De Name, Age, Gender, Interests, Language, Country en Photo behoort tot de infor
 ### Matching
 #### Liked and Disliked
 Liked en disliked laten zien wie er zijn geliked en gedisliked door de gebruiker. Zo weten wij ook welke andere gebruikers de huidige gebruiker heeft gehad. Aangezien er wordt gezocht naar users waarvan de username zich niet bevindt in Liked en Disliked. Zie code snippet.
-JavaScript
-```
+``` javascript
        const firstMatch = await users.findOne({
            ...filters,
            username: {
@@ -23,8 +22,7 @@ JavaScript
 ```
 
 Als de gebruiker op like klikt wordt de username ook gepushed naar liked in de db hetzelfde geldt voor disliked maar wordt de username naar disliked gepushed. Zie code snippet, wij hebben expres gebruik gemaakt van de usernames om zo onze data in de database overzichtelijk te houden vandaar dat wij ook geen objectId’s hebben gebruikt om te pushen. 
-JavaScript
-```
+``` javascript
        await users.updateOne(
            { username: currentUser.username }, // Update firstMatched db
            { $push: { liked: firstMatch.username } } // Add currentUser username to liked
@@ -33,8 +31,7 @@ JavaScript
 
 #### LikedBy
 De likedBy in de database is bedoeld om te weten door welke gebruikers de huidige gebruiker is geliked. Op deze manier wordt er ook gekeken of de gebruikers een match zijn. Dit wordt gedaan door na op de like geklikt te hebben, te kijken of de likedBy dezelfde username bevat net als die is geliked. Komen deze overeen is het een match. Zie code snippet.
-Javascript
-```
+```  javascript
        if (
            currentUser.liked.includes(firstMatch.username) &&
            currentUser.likedBy.includes(firstMatch.username)
@@ -66,8 +63,7 @@ Javascript
 
 #### Matches
 In de database hebben wij ook staan matches. In de matches worden alle matches getoond die de gebruikers hebben. De username’s van gebruikers komt terecht in de mastches doordat de code (zie code snippet) ervoor zorgt dat deze gepushed worden naar de juiste gebruiker. Dit gebeurd alleen als ze een match zijn.
-Javascript
-```
+```  javascript
            await users.updateOne(
                { username: currentUser.username }, // Update firstMatched db
                { $push: { matches: firstMatch.username } } // Add currentUser username to matches
@@ -81,14 +77,13 @@ Javascript
 ```
 
 Dit doe ik ook zodat de matches van de gebruikers makkelijker ingeladen kunnen worden.
-Javascript
-```
+```  javascript
 const userMatches = await users
            .find({ username: { $in: currentUser.matches } })
            .toArray()
 ```
-HTML
-```
+
+``` ejs
 <% userMatches.forEach((match)=> { %>
      <section class="matchable m-page">
        <article class="event-found">
