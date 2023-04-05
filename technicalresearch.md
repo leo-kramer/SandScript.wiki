@@ -15,7 +15,7 @@ To get some idea of what kind of audience is relevant to the concept, we grabbed
 To really know directly about our target audience, we decided to find an app that is similar to our concept and ask people directly for a short interview. We deliberately kept the questions fairly informal so that we could hopefully keep the interview going for a long time.
 We chose the _Bottled_ app to use for the interviews. The app also has the letter in the bottle concept and since the app is quite popular you can talk to a lot of people very quickly (quantity is very much needed as interviews over the internet don't happen that fast and can also quickly fall silent). More about the app can be found [here](#bottled).
 
-#### Interviewplan
+#### Interview Plan
 | Introductie |  |
 | ------------- |:-------------:|
 | Hello there! My name is Leo and I study Communication and Multimedia Design. Right now, I’m doing research for a school assignment that includes the app Bottled. Right now I’m in the part of my research where I need to find out more about the audience of Bottled, so I thought I would just directly use the app to ask! If you’re interested in a super small interview and maybe just chat afterwards! Keep the bottle :) | |
@@ -28,7 +28,7 @@ We chose the _Bottled_ app to use for the interviews. The app also has the lette
 | Is there any parts of the app you don’t enjoy? |  |
 | What you like to see anything about the app changed or added or removed? |  |
 
-#### Resultaten
+#### Results
 We got two interviews after sending the letter. The interviews were both done at the same time for a moment. This made it sometimes difficult for Leo to follow what was going on. The reason why it was done this way is because the internet often runs fast, so we were afraid that the whole interview would be lost if Leo didn't try to continue the conversation every time.
 
 | Interview #1 |  |

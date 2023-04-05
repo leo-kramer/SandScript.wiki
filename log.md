@@ -92,7 +92,7 @@ This week on Wednesday is when the deadline was for our project. We used these 3
 - Refactored project.
 - Finished CSS of project.
 - Restructured wiki with comments to communicate with team what to do next.
-- Wrote the chapters: ()
+- Wrote the chapters: Refactoring
 - Language and flow check of wiki
 
 ### Sven
