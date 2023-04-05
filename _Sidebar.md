@@ -11,6 +11,23 @@
 - [👥 Task Division](https://github.com/Leo-Wolff/SandScript/wiki/task)
 - [🕥 Git Strategy](https://github.com/Leo-Wolff/SandScript/wiki/git)
 - [📝 Code Standards](https://github.com/Leo-Wolff/SandScript/wiki/standards)
+- [🧹 Refactoring](https://github.com/Leo-Wolff/SandScript/wiki/refactoring)
+
+## Back-end
+
+- [📦 NPM Packages](https://github.com/Leo-Wolff/SandScript/wiki/npm)
+- [🏠 MVC Model](https://github.com/Leo-Wolff/SandScript/wiki/mvc)
+- [🏦 Database Structure](https://github.com/Leo-Wolff/SandScript/wiki/database)
+
+## Front-end
+
+- [💞 Client-side Cohesion](https://github.com/Leo-Wolff/SandScript/wiki/cohesion)
+- [🔨 Build Tools](https://github.com/Leo-Wolff/SandScript/wiki/buildtools)
+- [🏃 Performance](https://github.com/Leo-Wolff/SandScript/wiki/performance)
+
+<!-- ## Topics -->
+
+<!-- Add here your own heading for whichever topic you decided to do -->
 
 ## Process
 

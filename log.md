@@ -5,39 +5,19 @@
 Week 6 was when our team was officially formed and mainly discussed how will we work together within this project. We also integrated most of our features within our chosen concept. Other than that, we also took the time to redesign SandScript to give it a more professional and uniform look. This also got us to really think how the app as a whole works and the cohesion between our features.
 
 ### Enis
-Week 1:
 - Made the whole design of the app
 - Made all the icons that are visible in the app
 - Made the styling card so that we have 1 style to depend on.
 - Made the screen flow, so it clears with pages we have to make.
 - I worked on combining my matching function with the filtering function together with Kevin. It's now possible to change status to liked, we need to figure out how it works with the filter function. It works now for like 80%.
 
-Week 2:
-- Matched function made and tested.
-- MVC model tackled with Kevin so that there will be more of a structured work environment .
-- Added comments to code.
-- Added Kevin his part of sorting because his local environment has problems. 
-- Fixed a lot of errors with Kevin whilst changing to MVC.
-- fixed Kevin's problem, due to cookies.
-- Fixed merge problems between login and matching with Robin.
-
 ### Kevin
-Week 1:
 - Made a CSS file with every color, font, and spacing to use for this project.
 - Made a mock-up of a standard EJS file for every page we need.
 - Homepage has been made, just requires some slight tweaks according to the design.
 - Got the filter function to work and deployed it on the Discover page.
 - Wrote a piece in the wiki about the requirements for our app.
 - Worked on combining the matching function and the filtering function with Enis. It's done for 80%, just requires some tweaks on the filtering part.
-
-Week 2:
-- Sorting function made and tested
-- MVC model tackled with Enis so that there will be more of a structured work environment 
-- Added comments to code
-- Added styling to matches and on sorting function
-- Fixed a lot of errors with Enis whilst changing to MVC
-- On Friday, I got a problem with my local environment. This problem is still not fixed. I seem I can't get the latest version
-- Eventually fixed it. The cookies were the problem.
 
 ### Leo
 - Translated the entire wiki into English for consistency.
@@ -51,11 +31,45 @@ Week 2:
 - Discussed with Robin what we will do during the team project, since we have the same individual features. I will be focusing on the register feature and improving that.
 
 ### Robin 
-Week 1:
 - Add login to project
 - Add Mongoose (for now only user) 
 
-Week 2:
+
+## Week 7
+## TLDR
+In week 7 we got the first iteration going of combining our features together so that from there we could continue building up our own features. We also finished up the design of the concept itself and restructured our project so that it followed the MVC-model.
+
+### Enis
+- Matched function made and tested.
+- MVC model tackled with Kevin so that there will be more of a structured work environment .
+- Added comments to code.
+- Added Kevin his part of sorting because his local environment has problems. 
+- Fixed a lot of errors with Kevin whilst changing to MVC.
+- fixed Kevin's problem, due to cookies.
+- Fixed merge problems between login and matching with Robin.
+
+### Kevin
+- Sorting function made and tested
+- MVC model tackled with Enis so that there will be more of a structured work environment 
+- Added comments to code
+- Added styling to matches and on sorting function
+- Fixed a lot of errors with Enis whilst changing to MVC
+- On Friday, I got a problem with my local environment. This problem is still not fixed. I seem I can't get the latest version
+- Eventually fixed it. The cookies were the problem.
+
+### Leo
+- Worked on individual feature (I added a FileReader API to the bottle page)
+- Implement basic MVC Model routing for teammates to work off of.
+- Created the basic HTML and CSS for the drafts page.
+- Implemented create draft function.
+- Made drafts page functional with dynamic data.
+- Created and styled bottle page (with API in it).
+- Finished styling on the letter, drafts, and bottle page.
+- Added an update and delete draft functionality.
+
+### Sven
+
+### Robin
 - Removed Mongoose ​​after merging because I am the only one who has tuned his application to it. 
 - My entire function changed to Mongodb.
 - Fixing merge problems between login and matching with Enis.
@@ -63,3 +77,24 @@ Week 2:
 - Add all database info to input values for editing.
 - Add a function to not go to another page without logging in.
 - Translate Dutch to English in my feature. (I think everything 🤭)
+
+## Week 8
+## TLDR
+This week on Wednesday is when the deadline was for our project. We used these 3 days to once again merge all our features together so that we have our completed product (with some clean-up). We also finished up writing our wiki.
+
+### Enis
+
+### Kevin
+
+### Leo
+- Connected matching feature with drafts feature (author and recipient field get properly added).
+- Added recipient profile overview with dynamic data.
+- Refactored project.
+- Finished CSS of project.
+- Restructured wiki with comments to communicate with team what to do next.
+- Wrote the chapters: ()
+- Language and flow check of wiki
+
+### Sven
+
+### Robin

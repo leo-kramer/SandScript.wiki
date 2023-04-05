@@ -1,0 +1,2 @@
+# Client-side Cohesion 💞
+<!-- Explain how each feature links up with the other. Whoever decides to write this bit: just write whatever you understand and let the team know what else still needs to explained -->
