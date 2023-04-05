@@ -112,8 +112,7 @@ Below you can see an example document of a letter or draft.
 ### ObjectId
 The ObjectId is utilised when a user wishes to edit a specific draft. When clicking on the draft item in the `drafts.ejs` page the following front-end code will send the ObjectId over to the page `letter.ejs`.
 
-HTML
-```
+``` ejs
 <div class="draft-item">
                     <img
                         data-id="<%= draft._id %>"
@@ -123,8 +122,7 @@ HTML
                 </div>
 ``` 
 
-JavaScript
-```
+```  javascript
 const clickDraftItem = (e) => {
     const draftID = e.currentTarget.querySelector("img").getAttribute("data-id")
     console.log(draftID)
@@ -141,7 +139,7 @@ From there the back-end fetches draftID and uses it to find the specific draft w
 The author and recipient data is a direct connection between the users collection.
 The author field is used to define the ownership of the draft that is created. Then when loading in `drafts.ejs` the only drafts that get loaded in are that of the author, i.e. the user that is logged in.
 
-```
+```  javascript
 const currentUser = req.session.user.username
 
 let user = await dbController.userFromUsers("users", currentUser)
@@ -157,7 +155,7 @@ let user = await dbController.userFromUsers("users", currentUser)
 
 For finding the recipient of a letter we use a similar method to what we used when editing a draft item. Except this time instead of reading the information of an attribute, we merely read the innerHTML that EJS prints out in the matchlist on the page `match.ejs`. By adding their username in the URL of `letter.ejs`, we can grab that bit of text to search up the profile of the recipient.
 
-```
+```  javascript
 const matchID = req.query.matchID
         const matchUser = decodeURIComponent(matchID).trim()
 
@@ -176,7 +174,7 @@ Now that we have both the information of the recipient and author we push that i
 ### Text & Signed & Date
 The text is fetched by bodyParser and by grabbing the innerHTML of the Quill text editor. For signed a simple text input is used and the date is merely recorded by MongoDB itself. The date is kept at its purest form since in EJS we format it by locale. This way depending on the location of the user the date will print out accordingly making it more user-friendly.
 
-```
+```  javascript
 async function createDraft(
     collection,
     currentUser,
