@@ -3,7 +3,7 @@
 <!-- Explain what every field in a user document does (especially focus on how it takes care of matches) -->
 
 ### Profile Information
-<!-- age, name, gender, interests, language, country, photo -->
+De Name, Age, Gender, Interests, Language, Country en Photo behoort tot de informatie van een profiel.
 
 ### Account information
 <!-- username, password, email -->
