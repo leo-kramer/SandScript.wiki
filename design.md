@@ -11,6 +11,8 @@ Het lettertype dat we hebben gekozen is Ubuntu. Het is een rond lettertype dat m
 
 ## Minimum Viable Product
 <!-- This was used previously. The text and design will be editted once finished -->
-De wireframes besloot ik met lo-fi aan te geven aangezien [design](#design) de stijl van het product vrij duidelijk aangeeft.
+Dit is een me-fi screenflow van de app, hierbij krijgt de gebruiker een gevoel hoe de app werkt en wat die van de app kan verwachten. 
+
+Er is in de app gebruikgemaakt van primaire knoppen (voornamelijk gevuld lichtblauw) en secundaire knoppen (voornamelijk bestaand uit tekst met een underline). Zoals te zien is, zijn er ook rode cirkels met een getal erin die aangeven bij Home hoeveel schatkisten je hebt of brieven (flessen). In de menu is altijd een icoon gevuld zo ziet de gebruiker op welke pagina die zich bevindt. Mochten de iconen onduidelijk staan er onder de iconen ook de pagina’s benoemd. Dit zorgt voor feed forward zo ziet de gebruiker van te voren of er echt iets te vinden is op de home pagina. Voor de rest hebben we op sommige pagina’s bovenin een fles staan met een getal om te zien hoeveel flessen je nog kan versturen. De rode buttons zijn bedoeld om de gebruiker 2x te laten nadenken voordat erop wordt gedrukt. Deze buttons zijn voornamelijk (negatief denk aan dislike) vandaar de kleur rood omdat rood staat voor “pas op” en “fout”.
 
 <img src="img/screenflow.jpg" width="700px" alt="me-fi screenflow app">
