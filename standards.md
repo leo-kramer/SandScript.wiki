@@ -18,7 +18,7 @@ The following agreements were also made to keep the overall code structure simil
 - The CSS file will be structured by variables, general styling, page specific styling, section of a page specific styling (all of the styling will be applied in order of as you look at the page, so from top to bottom).
 - Avoid classes and id's as much as possible, if it is necessary prioritise classes over id's.
 - Comments that title which section of the app is being styled will be done as followed:
-```
+``` CSS
 /* ====================
 TITLE
 ==================== */

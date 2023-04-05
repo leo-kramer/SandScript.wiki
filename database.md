@@ -1,18 +1,28 @@
 # Database Structure 🏦
 
 ## Users
+The users collection handles all of the accounts registered in the concept.
 
-<!-- Explain what every field in a user document does (especially focus on how it takes care of matches) -->
+Below you can see an example document of an accounts.
+
+<img src="img/userDocumentExample.png" width="700px">
 
 ### Profile Information
+The following fields are all information within the profile that is used for filtering:
+- Age
+- Gender
+- Interests
+- Language
+- Country
 
-De Name, Age, Gender, Interests, Language, Country en Photo behoort tot de informatie van een profiel.
+The following fields are used for dynamic data:
+- Name
+- Photo
 
 ### Account information
-
 Username, email and password are used for registering an account. Username and password are also used to log in into an account. The username, email and password are put into the database after registering.
 
-```js
+```javascript
 const username = req.body.username
 const email = req.body.email
 const password = req.body.password
@@ -28,7 +38,7 @@ users.insertOne(user)
 
 The username is then used to check if the typed in username at the login page is the same as the one in the database. If that's true, then the user can log in.
 
-```js
+```javascript
 const currentUser = await users.findOne({
   username: req.body.username,
 })
@@ -38,7 +48,7 @@ const currentUser = await users.findOne({
 
 #### Liked and Disliked
 
-Liked en disliked laten zien wie er zijn geliked en gedisliked door de gebruiker. Zo weten wij ook welke andere gebruikers de huidige gebruiker heeft gehad. Aangezien er wordt gezocht naar users waarvan de username zich niet bevindt in Liked en Disliked. Zie code snippet.
+Liked and disliked show who has been liked and disliked by the user. This way we also know which other users the current user has seen in the discover page, since it searches for users whose username is not in Liked and Disliked.
 
 ```javascript
 const firstMatch = await users.findOne({
@@ -50,7 +60,7 @@ const firstMatch = await users.findOne({
 })
 ```
 
-Als de gebruiker op like klikt wordt de username ook gepushed naar liked in de db hetzelfde geldt voor disliked maar wordt de username naar disliked gepushed. Zie code snippet, wij hebben expres gebruik gemaakt van de usernames om zo onze data in de database overzichtelijk te houden vandaar dat wij ook geen objectId’s hebben gebruikt om te pushen.
+If the user clicks on like the username is also pushed to liked in the database. The same applies to disliked, but instead the username is pushed to disliked. You can see the code snippet below where we have deliberately used the usernames to keep our data in the database clear, which is also why we have not used object IDs to push.
 
 ```javascript
 await users.updateOne(
@@ -61,7 +71,7 @@ await users.updateOne(
 
 #### LikedBy
 
-De likedBy in de database is bedoeld om te weten door welke gebruikers de huidige gebruiker is geliked. Op deze manier wordt er ook gekeken of de gebruikers een match zijn. Dit wordt gedaan door na op de like geklikt te hebben, te kijken of de likedBy dezelfde username bevat net als die is geliked. Komen deze overeen is het een match. Zie code snippet.
+The likedBy in the database is meant to signify which users have liked the current user. This way it is also checked whether the users are a match. This is done by clicking on the like button, to see if the likedBy contains the same username as it was liked. If they match, it's a match.
 
 ```javascript
 if (
@@ -91,8 +101,7 @@ if (
 ```
 
 #### Matches
-
-In de database hebben wij ook staan matches. In de matches worden alle matches getoond die de gebruikers hebben. De username’s van gebruikers komt terecht in de mastches doordat de code (zie code snippet) ervoor zorgt dat deze gepushed worden naar de juiste gebruiker. Dit gebeurd alleen als ze een match zijn.
+We also have matches in the database. The matches show all matches that the users have. The usernames of users end up in the matches field because the code (see code snippet) ensures that they are pushed to the correct user. This only happens if they are a match.
 
 ```javascript
 await users.updateOne(
@@ -106,7 +115,7 @@ await users.updateOne(
 )
 ```
 
-Dit doe ik ook zodat de matches van de gebruikers makkelijker ingeladen kunnen worden.
+We have also created this bit of code to load in users more efficiently.
 
 ```javascript
 const userMatches = await users
@@ -114,7 +123,7 @@ const userMatches = await users
   .toArray()
 ```
 
-```ejs
+```HTML
 <% userMatches.forEach((match)=> { %>
      <section class="matchable m-page">
        <article class="event-found">
@@ -144,7 +153,7 @@ Below you can see an example document of a letter or draft.
 ### ObjectId
 The ObjectId is utilised when a user wishes to edit a specific draft. When clicking on the draft item in the `drafts.ejs` page the following front-end code will send the ObjectId over to the page `letter.ejs`.
 
-```ejs
+```HTML
 <div class="draft-item">
                     <img
                         data-id="<%= draft._id %>"

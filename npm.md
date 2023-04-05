@@ -12,7 +12,7 @@
 
 - Nodemon
 > With _Nodemon_ your server will automatically start running as soon as you have updated something. Normally you would have to run `node server.js` every time you change the terminal to reload your page. Using the run script below, _Nodemon_ can automatically do `node server.js` in the terminal on every change.
-> ```
+> ``` json
 > "scripts": {
 >      "start": "nodemon server.js"
 >    },
