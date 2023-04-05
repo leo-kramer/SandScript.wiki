@@ -121,8 +121,8 @@ This week on Wednesday is when the deadline was for our project. We used these 3
 - Refactored project.
 - Finished CSS of project.
 - Restructured wiki with comments to communicate with team what to do next.
-- Wrote the chapters: Refactoring, letters (within database structure), NPM packages.
-- Language and flow check of wiki
+- Wrote the chapters: Refactoring, letters (within database structure), NPM packages, Client-side Cohesion.
+- Language and flow check of wiki.
 
 ### Sven
 - Improved the styling of the register page so that it now matches the login page and the rest of the app
