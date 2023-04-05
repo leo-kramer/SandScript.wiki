@@ -20,5 +20,13 @@ gulp.task('watch', function() {
 })
 ```
 
+### Task
+in a task function, you can set a function or set of functions that performs a specific build task using the Gulp build system. In Gulp, a task is defined using the gulp.task method.
+
+The pipe() method is used to chain multiple stream operations together in order to perform a series of transformations on a file or set of files.
+
+### Watch
+With the watch function you can automatically detect changes in any file and pass it through to where it is supposed to.
+
 ## Gulp concat
 Having multiple files for different tasks is a nice way to work within a project. However, loading many separate files can increase page load times and slow down the user experience. Concatenation is the process of merging multiple files into a single file, which reduces the number of requests made to the server and speeds up page load times. So at the same time we made our project a little faster
