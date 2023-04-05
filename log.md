@@ -95,6 +95,7 @@ This week on Wednesday is when the deadline was for our project. We used these 3
 - Updated the screenflow.
 - Text written in Wiki Design and added images to it.
 - Text written in Wiki NPM packages (cookie-parser and cookie-session).
+- Text written in Wiki User database (Profile information and Matching ('liked, disliked, likedby and matches').
 
 ### Kevin
 - Merged Matchen with Filteren did it with Enis.
