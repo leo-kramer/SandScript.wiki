@@ -23,7 +23,7 @@ JavaScript
 ```
 
 Als de gebruiker op like klikt wordt de username ook gepushed naar liked in de db hetzelfde geldt voor disliked maar wordt de username naar disliked gepushed. Zie code snippet, wij hebben expres gebruik gemaakt van de usernames om zo onze data in de database overzichtelijk te houden vandaar dat wij ook geen objectId’s hebben gebruikt om te pushen. 
-Javascript
+JavaScript
 ```
        await users.updateOne(
            { username: currentUser.username }, // Update firstMatched db
