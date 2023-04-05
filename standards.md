@@ -5,6 +5,7 @@
 Since all of our team uses the formatter _Prettier_ we decided to continue using this formatter. We agreed upon the following settings for _Prettier_:
 - No `;` after a line of code
 - A tab will be 2 spaces.
+- `'` will be used as our quotation mark.
 
 ### ESLint
 Since all of our team uses the linter _ESLint_ we decided to continue using this linter.
