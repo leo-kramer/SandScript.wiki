@@ -1,9 +1,11 @@
 # Design 🎨
 <!-- This was used previously. The text and design will be editted once finished -->
 
-Omdat de thema gaat over een brief in een fles (en deze flessen op een strand gevonden worden) was dat een grote inspiratie om strand als thema aan te houden voor de webapp.
+Omdat het concept gaat over virtuele brieven in flessen te versturen en deze aanspoelen op het strand, hebben we gekozen voor een oceaan thema voor de app. Dit betekent dat de app voornamelijk blauwe tinten gebruikt. Om de brief eruit te laten springen en te doen denken aan de brieven zoals piraten ze kenden, heeft de brief een beige kleur gekregen. Hierdoor brengen we een avontuurlijk gevoel naar voren.
 
-Qua kleuren zocht ik vooral voor avontuurlijke kleuren en die ook een beetje donker waren (dark mode is een heel populair thema en geeft ook iets meer “rust” dan een heldere light mode. Op zich is ook een switch tussen de twee te coderen, maar afhankelijk van de tijd nemen we _dark mode first_ aan).
+Het was belangrijk voor ons om de app speels te houden en niet te serieus. Om dit te bereiken hebben we het icoon gebruik aangepakt. Zoals te zien is op de styling card, maken we voornamelijk gebruik van outlined iconen. Deze worden vooral gebruikt in het menu, zodat het er zo duidelijk mogelijk uitziet en de gebruiker weet waar hij of zij naartoe navigeert. We hebben cartoon iconen gebruikt voor eilanden, kisten en flessen om de speelsheid vast te houden in de app.
+
+Het lettertype dat we hebben gekozen is Ubuntu. Het is een rond lettertype dat makkelijk leesbaar is. We vonden het belangrijk dat de tekst goed leesbaar zou blijven.
 
 <img src="img/stylingcard.jpg" width="700px" alt="Styling card app">
 

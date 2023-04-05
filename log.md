@@ -68,6 +68,10 @@ In week 7 we got the first iteration going of combining our features together so
 - Added an update and delete draft functionality.
 
 ### Sven
+- Added my register feature to the group project
+- Added some basic styling to the register page
+- Implemented some code to the register page that encrypts passwords upon registering the account
+- Looked through some code we had at the end of the week
 
 ### Robin
 - Removed Mongoose ​​after merging because I am the only one who has tuned his application to it. 
@@ -96,5 +100,6 @@ This week on Wednesday is when the deadline was for our project. We used these 3
 - Language and flow check of wiki
 
 ### Sven
+- Improved the styling of the register page so that it now matches the login page and the rest of the app
 
 ### Robin
