@@ -1,16 +1,6 @@
 # NPM Packages 📦
-<!-- Explain which npm packages we used and what they do. You can just copy paste the explanations for it from your individual wiki. -->
-We installed the following NPM Packages:
 
-- Express
-> _Express_ is an NPM that you can use to set up routing in your server. In your code, indicate at _Express_ "if the user is on this page, show this". It is also easy to use with templating engines, because you can also load data with the page in this case.
-
-- MongoDB
-> The _MongoDB_ NPM package allows me to connect to my database at _Mongo_.
-
-- Quill
-> _Quill_ is a WYSIWYG (What You See Is What You Get) text editor. This allows the user not only to type text in a text field, but also to style it. _Quill_ does this by means of. HTML, this means that this data can also be retrieved to the database and can easily be printed with styling from another part of the website. _Quill_ also has a lot of configuration options.
-
+## devDependencies
 - ESLint
 > _ESLint_ is a linter that checks whether your code is not only semantically correct, but also consistent in style.
 
@@ -22,3 +12,39 @@ We installed the following NPM Packages:
 >    },
 > ```
 > Then run `npm run start` in the terminal to let the run script work.
+
+## Dependencies
+- bcrypt
+> _bcrypt_ is an NPM that hashes passwords. This ensures more an extra level of security for the user in case the database of a project gets compromised.
+
+- body-parser
+> _body-parser_ is a piece of middleware that extracts information from the HTML of a project via `req.body`.
+
+- camelCase
+> _camelCase_ is an NPM package that upholds camelCase standards instead of hyphen or any other alternatives.
+
+- cookie-parser
+<!-- SOMEONE ELSE EXPLAIN THIS PLEASE -->
+> .
+
+- cookie-session
+<!-- SOMEONE ELSE EXPLAIN THIS PLEASE -->
+> .
+
+- dotenv
+> _dotenv_ is a tool to save database log in information. This way you can hide that information when pushing it to GitHub to avoid your database from becoming compromised.
+
+- EJS
+> _EJS_ is a templating engine that can be used to print out dynamic data. It also is used for partials.
+
+- Express
+> _Express_ is an NPM that you can use to set up routing in your server. In your code, indicate at _Express_ "if the user is on this page, show this". It is also easy to use with templating engines, because you can also load data with the page in this case.
+
+- Express Session
+> _Express Session_ is a way to integrate sessions within your project. This way _Express_ saves the information that is recorded that session wishes to be recorded and can be used until the session gets terminated (or the server itself restarts).
+
+- MongoDB
+> The _MongoDB_ NPM package allows connection to the database of SandScript.
+
+- Quill
+> _Quill_ is a WYSIWYG (What You See Is What You Get) text editor. This allows the user not only to type text in a text field, but also to style it. _Quill_ does this by means of. HTML, this means that this data can also be retrieved to the database and can easily be printed with styling from another part of the website. _Quill_ also has a lot of configuration options.
