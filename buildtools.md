@@ -3,7 +3,7 @@
 To organise your work environment, it is nice to have different files for different purposes. Gulp is a tool used in web development to automate repetitive tasks, like compiling CSS or optimizing images. You define the tasks you want it to do in a JavaScript file, and Gulp does them for you when you run it from the command line. It's fast and efficient, and you can add extra features using plugins.
 
 In the code below we show you how we have set-up our gulp file:
-```
+```javascript
 const gulp = require('gulp')
 const concat = require('gulp-concat')
 
