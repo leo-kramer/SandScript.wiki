@@ -13,6 +13,9 @@ Since all of our team uses the linter _ESLint_ we decided to continue using this
 ## Other Agreements
 The following agreements were also made to keep the overall code structure similar:
 - JavaScript variables will be written via camelcase (i.e. homePage). With HTML and CSS we will use hyphens (i.e. home-page).
+``` javascript
+.myButton {} /* camelCase */
+```
 - In HTML section the page via the various feature within it and give all of those sections a class.
 - As styling coding language we will use CSS.
 - The CSS file will be structured by variables, general styling, page specific styling, section of a page specific styling (all of the styling will be applied in order of as you look at the page, so from top to bottom).
