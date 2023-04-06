@@ -22,5 +22,9 @@ The following agreements were also made to keep the overall code structure simil
 /* ====================
 TITLE
 ==================== */
+- CSS class will have hyphens when needed
+```CSS
+.my-button {} /* hyphens */
+```
 ```
 - In JavaScript use `async` for asynchronous programming.
